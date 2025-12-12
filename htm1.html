@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en"> 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="pageTitle">Armenian UNESCO Heritage</title>
+    
+    <link rel="stylesheet" href="cs.css"> 
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="container">
+            <a href="#" class="logo" data-i18n="logo">Armenian UNESCO Heritage</a>
+            <button class="menu-toggle" aria-label="Toggle navigation"><i class="fas fa-bars"></i></button>
+
+            <div class="nav-wrapper">
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="#home" data-i18n="navHome">Home</a></li>
+                        <li><a href="#about" data-i18n="navAbout">About</a></li>
+                        <li><a href="#heritage" data-i18n="navHeritage">Heritage Sites</a></li>
+                        <li><a href="#contact" data-i18n="navContact">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="header-actions">
+                    <div class="lang-switch">
+                        <button class="lang-btn active" data-lang="en">ENG</button>
+                        <button class="lang-btn" data-lang="hy">HY</button>
+                    </div>
+                    <a href="#" class="btn-primary" data-i18n="planTripBtn">Plan Your Trip</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="home" class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1 data-i18n="heroTitle"><strong>Armenian UNESCO Heritage</strong></h1>
+            <p data-i18n="heroSubtitle">Discover the ancient treasures and sacred sites that tell the story of one of the world's oldest civilizations</p>
+            <a href="#heritage" class="btn-secondary" data-i18n="exploreBtn">Explore Heritage Sites</a>
+        </div>
+    </section>
+
+    <section id="about" class="about-section">
+        <div class="container about-flex">
+            <div class="about-text">
+                <h2 data-i18n="aboutTitle">About Armenian Heritage</h2>
+                <p data-i18n="aboutParagraph1">Armenia, one of the world's oldest civilizations, is home to remarkable UNESCO World Heritage Sites that showcase its rich cultural and religious history. As the first nation to adopt Christianity as a state religion in <strong>301 AD</strong>, Armenia's monasteries and churches stand as testaments to centuries of faith, artistry, and resilience.</p>
+                <p data-i18n="aboutParagraph2">These sacred sites, nestled in breathtaking mountain landscapes, represent masterpieces of Armenian architecture and are living monuments to the nation's enduring spirit and cultural identity.</p>
+                <div class="stats">
+                    <div class="stat-item">
+                        <span class="stat-number">8</span>
+                        <span class="stat-label" data-i18n="statSites">UNESCO World Heritage Sites</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">301</span>
+                        <span class="stat-label" data-i18n="statYear">Year Christianity was adopted</span>
+                    </div>
+                </div>
+            </div>
+            <div class="about-image">
+                <img src="https://www.shutterstock.com/image-photo/etchmiadzin-cathedral-mother-church-armenian-600nw-2344402599.jpg" alt="Ancient Armenian Church" data-i18n="altAboutImage" alt-hy="Հայկական Հնագույն Եկեղեցի">
+            </div>
+        </div>
+    </section>
+
+    <section id="heritage" class="heritage-section">
+        <div class="container">
+            <h2 data-i18n="heritageTitle">UNESCO World Heritage Sites of Armenia</h2>
+            <p class="section-description" data-i18n="heritageSubtitle">Explore Armenia`s UNESCO Cultural Heritage sites</p>
+            <div class="heritage-grid">
+                
+                <div class="heritage-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://d31qtdfy11mjj9.cloudfront.net/places/1562169611528964744.jpg">
+                        <span class="card-year">11.09.2025</span>
+                    </div>
+                    <h3 data-i18n="khachkarsTitle">Armenian Khachkars</h3>
+                    <p data-i18n="khachkarsSummary">Khachkars are stone monuments carved by craft workers in Armenia and communities of the Armenian diaspora...</p>
+                    <button class="learn-more" onclick="showDetails('Khachkars')" data-i18n="learnMoreBtn">⭢ Learn More</button>
+                </div>
+                
+                <div class="heritage-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://diasporarm.org/wp-content/uploads/2024/02/FB-1.jpg"/>
+                        <span class="card-year">11.09.2025</span>
+                    </div>
+                    <h3 data-i18n="letterArtTitle">Armenian letter art and its cultural expressions</h3>
+                    <p data-i18n="letterArtSummary">Armenian letter art and its cultural expressions constitutes the centuries-old art of Armenian letters...</p>
+                    <button class="learn-more" onclick="showDetails('letter')" data-i18n="learnMoreBtn">⭢ Learn More</button>
+                </div>
+
+                <div class="heritage-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://ich.unesco.org/img/photo/thumb/10925-BIG.jpg" />
+                        <span class="card-year">11.09.2025</span>
+                    </div>
+                    <h3 data-i18n="kochariTitle">Kochari</h3>
+                    <p data-i18n="kochariSummary">Kochari is a traditional Armenian dance widely performed across the country...</p>
+                    <button class="learn-more" onclick="showDetails('kochari')" data-i18n="learnMoreBtn">⭢ Learn More</button>
+                </div>
+
+                <div class="heritage-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://whc.unesco.org/uploads/thumbs/site_0777_0026-750-750-20241024163035.webp"/>
+                        <span class="card-year">11.09.2025</span>
+                    </div>
+                    <h3 data-i18n="haghpatTitle">Haghpat and Sanahin</h3>
+                    <p data-i18n="haghpatSummary">The two monastic complexes of Haghpat and Sanahin are a serial property situated in the Lori Marz (region) of Armenia...</p>
+                    <button class="learn-more" onclick="showDetails('Sanahin')" data-i18n="learnMoreBtn">⭢ Learn More</button>
+                </div>
+
+                <div class="heritage-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://phoenixtour.org/wp-content/uploads/2021/05/00-ARMENIAN-DUDUK-cover-photo.jpg" />
+                        <span class="card-year">11.09.2025</span>
+                    </div>
+                    <h3 data-i18n="dudukTitle">Duduk</h3>
+                    <p data-i18n="dudukSummary">The duduk, the Armenian oboe, is a double-reed wind instrument with a warm, soft, and slightly nasal timbre...</p>
+                    <button class="learn-more" onclick="showDetails('duduk')" data-i18n="learnMoreBtn">⭢ Learn More</button>
+                </div>
+
+                <div class="heritage-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://armenia-hayastan.com/wp-content/uploads/2023/06/armenian-lavash.jpg" />
+                        <span class="card-year">11.09.2025</span>
+                    </div>
+                    <h3 data-i18n="lavashTitle">Lavash</h3>
+                    <p data-i18n="lavashSummary">Lavash is a traditional thin Armenian bread that is an important part of the national cuisine...</p>
+                    <button class="learn-more" onclick="showDetails('Lavash')" data-i18n="learnMoreBtn">⭢ Learn More</button>
+                </div>
+
+                <div class="heritage-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://whc.unesco.org/uploads/thumbs/site_0960_0035-1200-630-20241024163338.jpg" />
+                        <span class="card-year">11.09.2025</span>
+                    </div>
+                    <h3 data-i18n="geghardTitle">The Monastery of Geghard and the Upper Azat Valley</h3>
+                    <p data-i18n="geghardSummary">The Monastery of Geghard and the Upper Azat Valley is a designated UNESCO World Heritage Site...</p>
+                    <button class="learn-more" onclick="showDetails('geghard')" data-i18n="learnMoreBtn">⭢ Learn More</button>
+                </div>
+
+                <div class="heritage-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://happyholidays.am/wp-content/uploads/2025/07/zvarnots-armenia.jpg" />
+                        <span class="card-year">11.09.2025</span>
+                    </div>
+                    <h3 data-i18n="zvartnotsTitle">Zvartnots Archaeological Site</h3>
+                    <p data-i18n="zvartnotsSummary">Zvartnots Cathedral is a 7th-century Armenian church built between 643 and 652 AD during the rule of Catholicos Nerses III...</p>
+                    <button class="learn-more" onclick="showDetails('zvartnoc')" data-i18n="learnMoreBtn">⭢ Learn More</button>  
+                </div>
+            </div>
+            
+            <div id="details-container" class="details-section hidden">
+                <button class="close-details" onclick="hideDetails()" data-i18n="closeDetailsBtn">✖ Close Details</button>
+                <div id="details-content"></div>
+            </div>
+            
+        </div>
+    </section>
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 data-i18n="contactTitle">Contact Us</h2>
+            <p data-i18n="contactText">For inquiries regarding heritage sites, tours, or media, please contact us via email:</p>
+            <p class="contact-email-link">
+                <i class="fas fa-envelope"></i> 
+                <a href="mailto:armeniaunescoheritage2025@gmail.com">armeniaunescoheritage2025@gmail.com</a>
+            </p>
+        </div>
+    </section>
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <h4 data-i18n="footerCol1Title">About UNESCO Heritage</h4>
+                <p data-i18n="footerCol1Text">Preserving and celebrating Armenia's cultural treasures for future generations.</p>
+            </div>
+            <div class="footer-col">
+                <h4 data-i18n="footerCol2Title">Quick Links</h4>
+                <ul>
+                    <li><a href="#" data-i18n="navHome">Home</a></li>
+                    <li><a href="#" data-i18n="navAbout">About</a></li>
+                    <li><a href="#" data-i18n="navHeritage">Heritage Sites</a></li>
+                    <li><a href="#" data-i18n="navContact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4 data-i18n="footerCol3Title">Resources</h4>
+                <ul>
+                    <li><a href="#">UNESCO Official Site</a></li>
+                    <li><a href="#">Armenian Tourism</a></li>
+                    <li><a href="#">Cultural Events</a></li>
+                    <li><a href="#">Preservation Efforts</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p data-i18n="footerCopyright">&copy; 2025 Armenian UNESCO Heritage. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        const translations = {
+            en: {
+                pageTitle: 'Armenian UNESCO Heritage',
+                logo: 'Armenian UNESCO Heritage',
+                navHome: 'Home',
+                navAbout: 'About',
+                navHeritage: 'Heritage Sites',
+                navContact: 'Contact',
+                planTripBtn: 'Plan Your Trip',
+                heroTitle: 'Armenian UNESCO Heritage',
+                heroSubtitle: 'Discover the ancient treasures and sacred sites that tell the story of one of the world\'s oldest civilizations',
+                exploreBtn: 'Explore Heritage Sites',
+                aboutTitle: 'About Armenian Heritage',
+                aboutParagraph1: 'Armenia, one of the world\'s oldest civilizations, is home to remarkable UNESCO World Heritage Sites that showcase its rich cultural and religious history. As the first nation to adopt Christianity as a state religion in <strong>301 AD</strong>, Armenia\'s monasteries and churches stand as testaments to centuries of faith, artistry, and resilience.',
+                aboutParagraph2: 'These sacred sites, nestled in breathtaking mountain landscapes, represent masterpieces of Armenian architecture and are living monuments to the nation\'s enduring spirit and cultural identity.',
+                statSites: 'UNESCO World Heritage Sites',
+                statYear: 'Year Christianity was adopted',
+                altAboutImage: 'Ancient Armenian Church',
+                heritageTitle: 'UNESCO World Heritage Sites of Armenia',
+                heritageSubtitle: 'Explore Armenia`s UNESCO Cultural Heritage sites',
+                contactTitle: 'Contact Us', 
+                contactText: 'For inquiries regarding heritage sites, tours, or media, please contact us via email:', 
+                learnMoreBtn: '⭢ Learn More',
+                closeDetailsBtn: '✖ Close Details',
+                khachkarsTitle: 'Armenian Khachkars',
+                khachkarsSummary: 'Khachkars are stone monuments carved by craft workers in Armenia and communities of the Armenian diaspora...',
+                letterArtTitle: 'Armenian letter art and its cultural expressions',
+                letterArtSummary: 'Armenian letter art and its cultural expressions constitutes the centuries-old art of Armenian letters...',
+                kochariTitle: 'Kochari',
+                kochariSummary: 'Kochari is a traditional Armenian dance widely performed across the country...',
+                haghpatTitle: 'Haghpat and Sanahin',
+                haghpatSummary: 'The two monastic complexes of Haghpat and Sanahin are a serial property situated in the Lori Marz (region) of Armenia...',
+                dudukTitle: 'Duduk',
+                dudukSummary: 'The duduk, the Armenian oboe, is a double-reed wind instrument with a warm, soft, and slightly nasal timbre...',
+                lavashTitle: 'Lavash',
+                lavashSummary: 'Lavash is a traditional thin Armenian bread that is an important part of the national cuisine...',
+                geghardTitle: 'The Monastery of Geghard and the Upper Azat Valley',
+                geghardSummary: 'The Monastery of Geghard and the Upper Azat Valley is a designated UNESCO World Heritage Site...',
+                zvartnotsTitle: 'Zvartnots Archaeological Site',
+                zvartnotsSummary: 'Zvartnots Cathedral is a 7th-century Armenian church built between 643 and 652 AD during the rule of Catholicos Nerses III...',
+                footerCol1Title: 'About UNESCO Heritage',
+                footerCol1Text: 'Preserving and celebrating Armenia\'s cultural treasures for future generations.',
+                footerCol2Title: 'Quick Links',
+                footerCol3Title: 'Resources',
+                footerCopyright: '&copy; 2025 Armenian UNESCO Heritage. All rights reserved.',
+            },
+            hy: {
+                pageTitle: 'Հայկական ժառանգություն',
+                logo: 'Հայաստանի ՅՈՒՆԵՍԿՕ-ի ժառանգությունը',
+                navHome: 'Գլխավոր',
+                navAbout: 'Մեր Մասին',
+                navHeritage: 'Ժառանգության վայրեր',
+                navContact: 'Կապ',
+                planTripBtn: 'Ծրագրել Ձեր Ճամփորդությունը',
+                heroTitle: '<strong>Հայաստանի ՅՈՒՆԵՍԿՕ-ի ժառանգություն</strong>',
+                heroSubtitle: 'Բացահայտեք հնագույն գանձերն ու սրբավայրերը, որոնք պատմում են աշխարհի հնագույն քաղաքակրթություններից մեկի պատմությունը',
+                exploreBtn: 'Բացահայտել Վայրերը',
+                aboutTitle: 'Հայկական Ժառանգության Մասին',
+                aboutParagraph1: 'Հայաստանը, որը աշխարհի հնագույն քաղաքակրթություններից է, ունի ՅՈՒՆԵՍԿՕ-ի Համաշխարհային ժառանգության ուշագրավ վայրեր, որոնք ցուցադրում են նրա հարուստ մշակութային և կրոնական պատմությունը: Որպես առաջին ազգ, որն ընդունել է Քրիստոնեությունը որպես պետական կրոն <strong>301 թ.-ին</strong>, Հայաստանի վանքերն ու եկեղեցիները դարեր շարունակ հավատի, արվեստի և տոկունության վկայություններ են:',
+                aboutParagraph2: 'Այս սուրբ վայրերը, որոնք գտնվում են լեռնային ցնցող լանդշաֆտներում, ներկայացնում են հայկական ճարտարապետության գլուխգործոցները և ազգի հարատև ոգու ու մշակութային ինքնության կենդանի հուշարձաններն են:',
+                statSites: 'ՅՈՒՆԵՍԿՕ-ի Համաշխարհային Ժառանգության վայր',
+                statYear: 'Քրիստոնեության ընդունման տարին',
+                altAboutImage: 'Հայկական Հնագույն Եկեղեցի',
+                heritageTitle: 'Հայաստանի ՅՈՒՆԵՍԿՕ-ի Համաշխարհային Ժառանգության վայրեր',
+                heritageSubtitle: 'Բացահայտեք Հայաստանի ՅՈՒՆԵՍԿՕ-ի Մշակութային Ժառանգության վայրերը',
+                contactTitle: 'Կապ Մեզ հետ', 
+                contactText: 'Ժառանգության վայրերի, շրջագայությունների կամ մեդիայի վերաբերյալ հարցումների համար խնդրում ենք կապվել մեզ հետ էլփոստով:', 
+                learnMoreBtn: '⭢ Իմանալ Ավելին',
+                closeDetailsBtn: '✖ Փակել Մանրամասները',
+                khachkarsTitle: 'Հայկական Խաչքարեր',
+                khachkarsSummary: 'Խաչքարերը քարե սալիկներ են, որոնք քանդակվել են Հայաստանում և հայկական սփյուռքի համայնքներում արհեստավորների կողմից...',
+                letterArtTitle: 'Հայկական տառարվեստը և դրա մշակութային դրսևորումները',
+                letterArtSummary: 'Հայկական տառարվեստը և դրա մշակութային դրսևորումները դարերով հարուստ հայկական տառերի արվեստներն են...',
+                kochariTitle: 'Քոչարի',
+                kochariSummary: 'Քոչարին ավանդական հայկական պար է, որը լայնորեն տարածված է ամբողջ երկրում...',
+                haghpatTitle: 'Հաղպատ և Սանահին',
+                haghpatSummary: 'Հաղպատի և Սանահինի երկու վանական համալիրները Հայաստանի Լոռու մարզում գտնվող սերիական սեփականություն են...',
+                dudukTitle: 'Դուդուկ',
+                dudukSummary: 'Դուդուկը, հայկական հոբոյը, երկլեզվակյա փողային գործիք է, որն ունի տաք, մեղմ և թեթևակի քթային տեմբր...',
+                lavashTitle: 'Լավաշ',
+                lavashSummary: 'Լավաշը ավանդական բարակ հայկական հաց է, որը ազգային խոհանոցի կարևոր մասն է կազմում...',
+                geghardTitle: 'Գեղարդի վանքը և Ազատի վերին հովիտը',
+                geghardSummary: 'Գեղարդի վանքը և Ազատի վերին հովիտը ՅՈՒՆԵՍԿՕ-ի Համաշխարհային ժառանգության վայր է...',
+                zvartnotsTitle: 'Զվարթնոցի հնագիտական վայր',
+                zvartnotsSummary: 'Զվարթնոցի մայր տաճարը 7-րդ դարի հայկական եկեղեցի է, որը կառուցվել է 643-652 թվականներին Կաթողիկոս Ներսես III-ի օրոք...',
+                footerCol1Title: 'ՅՈՒՆԵՍԿՕ-ի Ժառանգության մասին',
+                footerCol1Text: 'Պահպանելով և մեծարելով Հայաստանի մշակութային գանձերը ապագա սերունդների համար։',
+                footerCol2Title: 'Արագ Հղումներ',
+                footerCol3Title: 'Ռեսուրսներ',
+                footerCopyright: '© 2025 Հայկական ՅՈՒՆԵՍԿՕ-ի Ժառանգություն։ Բոլոր իրավունքները պաշտպանված են:',
+            },
+        };
+
+        const langBtns = document.querySelectorAll('.lang-btn');
+        const htmlElement = document.documentElement;
+
+        function updateContent(lang) {
+            const dictionary = translations[lang];
+
+            document.querySelectorAll('[data-i18n]').forEach(element => {
+                const key = element.getAttribute('data-i18n');
+                if (dictionary[key]) {
+
+                    element.innerHTML = dictionary[key];
+                }
+            });
+
+            document.querySelectorAll('[alt-hy]').forEach(image => {
+                const altKey = (lang === 'hy' && image.getAttribute('alt-hy')) ? 'alt-hy' : 'alt';
+                image.setAttribute('alt', image.getAttribute(altKey));
+            });
+
+            htmlElement.setAttribute('lang', lang);
+        }
+
+        langBtns.forEach(button => {
+            button.addEventListener('click', () => {
+                const newLang = button.getAttribute('data-lang');
+  
+                langBtns.forEach(btn => btn.classList.remove('active'));
+                button.classList.add('active');
+
+                updateContent(newLang);
+
+                console.log('Language switched to:', newLang);
+            });
+        });
+
+        document.addEventListener('DOMContentLoaded', () => {
+            updateContent(htmlElement.getAttribute('lang') || 'en');
+        });
+
+        const menuToggle = document.querySelector('.menu-toggle');
+        const navWrapper = document.querySelector('.nav-wrapper');
+
+        menuToggle.addEventListener('click', () => {
+            navWrapper.classList.toggle('active');
+            menuToggle.querySelector('i').classList.toggle('fa-bars');
+            menuToggle.querySelector('i').classList.toggle('fa-times');
+        });
+
+        const siteDetails = {
+            'Khachkars': {
+                titleKey: 'khachkarsTitle',
+                contentKey: 'Khachkars', 
+                content: {
+                    en: `<p>Khachkars are stone stones carved by craft workers in Armenia and communities of the Armenian diaspora. They serve as centers of worship, memorial stones, and relics, helping communication between the everyday and the divine. Khachkars reach 1.5 meters in height and are decorated with a carved decorative cross at the center, resting on a symbol of the sun or the symbol of forever, complemented by floral and designs, as well as carved figures of saints and animals. Khachkars are usually made of local stone and carved using a chisel, mark, sharp pen, and hammer. The carving is then polished with fine sand. Small chips and mistakes are smoothed with clay or lime and then painted. Once completed, the khachkar is installed during a small religious ceremony. After blessing, the khachkar is believed to have sacred powers and can grant help, protection, victory, long life, remembrance, and mediation in the saving of the soul. Of the more than 50,000 khachkars in Armenia, each has its own unique pattern, and no two are alike. The art of khachkar making is passed down from generation to generation or from expert to learner, passing on traditional techniques and patterns, while simultaneously encouraging regional difference and individual improvisation..</p>
+                         <p><img src="https://d31qtdfy11mjj9.cloudfront.net/places/1562169611528964744.jpg" style="width:100%; height:auto; border-radius: 4px; margin-top: 15px;"></p>`,
+                    hy: `<p>Խաչքարերը քարե քարեր են, որոնք փորագրված են Հայաստանի և հայկական սփյուռքի համայնքների արհեստավորների կողմից: Դրանք ծառայում են որպես պաշտամունքի կենտրոններ, հուշաքարեր և մասունքներ՝ օգնելով առօրյայի և աստվածայինի միջև հաղորդակցությանը: Խաչքարերը հասնում են 1.5 մետր բարձրության և զարդարված են կենտրոնում փորագրված դեկորատիվ խաչով, որը հենվում է արևի կամ հավերժության խորհրդանիշի վրա, լրացվում է ծաղկային նախշերով, ինչպես նաև սրբերի և կենդանիների փորագրված պատկերներով: Խաչքարերը սովորաբար պատրաստվում են տեղական քարից և փորագրվում են քերիչով, նշանով, սուր գրիչով և մուրճով: Այնուհետև փորագրությունը հղկվում է մանր ավազով: Փոքր կտորներն ու սխալները հարթեցվում են կավով կամ կրով, ապա ներկվում: Ավարտվելուց հետո խաչքարը տեղադրվում է փոքր կրոնական արարողության ժամանակ: Օրհնությունից հետո խաչքարը, ենթադրվում է, որ ունի սրբազան ուժ և կարող է շնորհել օգնություն, պաշտպանություն, հաղթանակ, երկարակեցություն, հիշողություն և միջնորդություն հոգու փրկության գործում: Հայաստանում ավելի քան 50,000 խաչքարերից յուրաքանչյուրն ունի իր ուրույն նախշը, և չկան երկուսը միանման: Խաչքարագործության արվեստը փոխանցվում է սերնդեսերունդ կամ մասնագետից սովորողին՝ փոխանցելով ավանդական տեխնիկան և նախշերը, միաժամանակ խրախուսելով տարածաշրջանային տարբերությունները և անհատական իմպրովիզացիան։.</p>
+                         <p><img src="https://d31qtdfy11mjj9.cloudfront.net/places/1562169611528964744.jpg" style="width:100%; height:auto; border-radius: 4px; margin-top: 15px;"></p>`
+                }
+            },
+            'letter': {
+                titleKey: 'letterArtTitle',
+                contentKey: 'letter',
+                content: {
+                    en: `<p>Armenian letter art and its cultural expressions constitutes the centuries-old art of Armenian letters, Armenian scripts, the rich culture of decorating letters and its various uses. The element is based on the Armenian alphabet created in 405 AD by Mesrop Mashtots, following the ‘one-letter-for-one-sound’ principle. The element is also distinguished by its wide range of ornamental scripts, generally classified by their shapes; knots, birds, animals, people, and mythical or imaginary creatures. Since their invention, Armenian letters have not only served their primary function to create written heritage, but also as numbers, cryptographs, riddles etc. Today, the letters are also used in handicrafts. Armenian letter art has penetrated almost all layers of society, particularly folk art. The element is practised across the Armenian territory and is integral to the cultural identity of Armenian people. Its bearers and practitioners include artists, carpet weavers, embroiderers, sculptors, linguists, calligraphists, jewellers and others. Educational institutions at all levels are involved in transmitting the related knowledge and skills to future generations, and several youth centres accord great importance to teaching Armenian letter art. Since 2008, continuous support has been shown for the annual ‘Granshan’ international design competition, and the Armenian Apostolic Church is central to acquainting children and youngsters with the element..</p>
+                         <p><img src="https://visityerevan.am/media/images/bp0h8mdch.jpg" style="width:100%; height:auto; border-radius: 4px; margin-top: 15px;"></p>`,
+                    hy: `<p>Հայկական տառարվեստը և դրա մշակութային դրսևորումները կազմում են հայկական տառերի, հայկական գրերի, տառերը զարդարելու հարուստ մշակույթի և դրա տարբեր կիրառությունների դարավոր արվեստը։ Տարրը հիմնված է Մեսրոպ Մաշտոցի կողմից մ.թ. 405-ին ստեղծված հայկական այբուբենի վրա՝ հետևելով «մեկ տառ՝ մեկ հնչյուն» սկզբունքին։ Այն  նաև առանձնանում է զարդարանքների լայն շրջանակով, որոնք ընդհանուր առմամբ դասակարգվում են ըստ իրենց ձևերի. թռչուններ, կենդանիներ, մարդիկ և առասպելական կամ երևակայական էակներ։ Իրենց գյուտից ի վեր հայկական տառերը ծառայել են ոչ միայն որպես գրավոր ժառանգություն ստեղծելու հիմնական գործառույթ, այլև որպես թվեր, գաղտնագրեր, հանելուկներ և այլն: Ներկայումս տառերը օգտագործվում են նաև արհեստագործության մեջ։ Հայկական տառարվեստը ներթափանցել է հասարակության գրեթե բոլոր շերտերը, հատկապես՝ ժողովրդական արվեստը։ Գործում է ամբողջ հայկական տարածքում և անբաժանելի է հայ ժողովրդի մշակութային ինքնութունից։ Դրա կրողներն ու գործադրողները ներառում են նկարիչներ, գորգագործներ, ասեղնագործներ, քանդակագործներ, լեզվաբաններ, գեղագրիչներ, ոսկերիչներ և այլք: Բոլոր մակարդակների կրթական հաստատությունները ներգրավված են համապատասխան գիտելիքներն ու հմտությունները հաջորդ սերունդներին փոխանցելու գործում, և մի շարք երիտասարդական կենտրոններ մեծ նշանակություն են տալիս հայկական տառարվեստի դասավանդմանը։ 2008 թվականից շարունակական աջակցություն է ցուցաբերվում  «Գրանշան» միջազգային դիզայնի մրցույթին, և Հայ Առաքելական Եկեղեցին կենտրոնական դեր ունի երեխաներին և երիտասարդներին տարրի հետ ծանոթացնելու գործում։</p>
+                         <p><img src="https://visityerevan.am/media/images/bp0h8mdch.jpg" style="width:100%; height:auto; border-radius: 4px; margin-top: 15px;"></p>`
+                }
+            },
+            'kochari': {
+                titleKey: 'kochariTitle',
+                contentKey: 'kochari',
+                content: {
+                    en: `<p>Քոչարին հայկական ավանդական պար է, որը լայնորեն տարածված է ամբողջ երկրում։Այն տոնական միջոցառումների,ընտանեկան հավաքների,ազգային տոների և համայնքային իրադարձությունների անբաժան մասն է կազմում՝ բաց լինելով բոլորի համար՝անկախ տարիքից,սեռից կամ սոցիալական կարգավիճակից։Քոչարին միավորում է մարդկանց,ձևավորում ընդհանուր ինքնության և համերաշխության զգացում,պահպանելով պատմական ,մշակութային և էթնիկ հիշողությունը,ինչպես նաև խթանում է պոխադարձ հարգանքը սերունդների միջև։                                                                                                    Քոչարիի փոխանցման գործընթացը երբեք չի ընդհատվել․այն շարունակվում է թե ֆորմալ, թե ոչ ֆորմալ ձևերով։2004 թվականից «Ժողովրդական երգ և պար» առարկան ներառվել է Հայաստանի հանրային դպրոցական ուսումնական ծրագրում։Երիտասարդական արվեստի կենտրոնները  նույնպես կազմակերպում են կրթական ծրագրեր,իսկ բազմաթիվ ժողովրդական պարի խմբեր՝ որոնցից որոշները ձևավորվել են դեռևս 1960-ական թվականներին ,շարունակում են ակտիվ գործել երկրի տարբեր շրջաններում։Պարն այսօր առավել տեսանելի է դարձել  նաև թվային հարթակների,մեդիա լուսաբանման և հասարակական կազմակերպությունների կողմից պարի դասերի պարբերական կազմակերպման շնորհիվ։                                                                                                                                      Ոչ ֆորմալ փոխանցումը տեղի է ունենում ընտանիքներում և ինքնաբուխ ձևավորված  պարի խմբերում։Համայնքները կազմակերպությունները և անհատները կենսական դեր են խաղում Քոչարիի պահպանման և տարածման գործում։Կարևոր նախաձեռնություններից մեկն է «Մեր պարերն ու մենք» ծրագիրը,որը մեկնարկել է 2008 թվականին՝ ընդգրկելով փորձառու ապրողների և մշակույթի գործիչների,ովքեր նվիրված են այս կենդանի ավանդույթի պահպանմանը։.</p>
+                         <p><img src="https://ich.unesco.org/img/photo/thumb/10925-BIG.jpg" style="width:100%; height:auto; border-radius: 4px; margin-top: 15px;"></p>`,
+                    hy: `<p>Քոչարին հայկական ավանդական պար է, որը լայնորեն տարածված է ամբողջ երկրում։Այն տոնական միջոցառումների,ընտանեկան հավաքների,ազգային տոների և համայնքային իրադարձությունների անբաժան մասն է կազմում՝ բաց լինելով բոլորի համար՝անկախ տարիքից,սեռից կամ սոցիալական կարգավիճակից։Քոչարին միավորում է մարդկանց,ձևավորում ընդհանուր ինքնության և համերաշխության զգացում,պահպանելով պատմական ,մշակութային և էթնիկ հիշողությունը,ինչպես նաև խթանում է պոխադարձ հարգանքը սերունդների միջև։                                                                                                    Քոչարիի փոխանցման գործընթացը երբեք չի ընդհատվել․այն շարունակվում է թե ֆորմալ, թե ոչ ֆորմալ ձևերով։2004 թվականից «Ժողովրդական երգ և պար» առարկան ներառվել է Հայաստանի հանրային դպրոցական ուսումնական ծրագրում։Երիտասարդական արվեստի կենտրոնները  նույնպես կազմակերպում են կրթական ծրագրեր,իսկ բազմաթիվ ժողովրդական պարի խմբեր՝ որոնցից որոշները ձևավորվել են դեռևս 1960-ական թվականներին ,շարունակում են ակտիվ գործել երկրի տարբեր շրջաններում։Պարն այսօր առավել տեսանելի է դարձել  նաև թվային հարթակների,մեդիա լուսաբանման և հասարակական կազմակերպությունների կողմից պարի դասերի պարբերական կազմակերպման շնորհիվ։                                                                                                                                      Ոչ ֆորմալ փոխանցումը տեղի է ունենում ընտանիքներում և ինքնաբուխ ձևավորված  պարի խմբերում։Համայնքները կազմակերպությունները և անհատները կենսական դեր են խաղում Քոչարիի պահպանման և տարածման գործում։Կարևոր նախաձեռնություններից մեկն է «Մեր պարերն ու մենք» ծրագիրը,որը մեկնարկել է 2008 թվականին՝ ընդգրկելով փորձառու ապրողների և մշակույթի գործիչների,ովքեր նվիրված են այս կենդանի ավանդույթի պահպանմանը։.</p>
+                         <p><img src="https://ich.unesco.org/img/photo/thumb/10925-BIG.jpg" style="width:100%; height:auto; border-radius: 4px; margin-top: 15px;"></p>`
+                }
+            },
+            'Sanahin': {
+                titleKey: 'haghpatTitle',
+                contentKey: 'Sanahin',
+                content: {
+                    en: `<p>The two monastic complexes of Haghpat and Sanahin are a serial property situated in the Lori Marz (region) of Armenia. Dating to the 10th to 13th centuries, the functional role, location and stylistic characteristics were taken into consideration during the construction of each new building. The monastery of Haghpat, founded by Queen Khosrovanush in AD 976, consists of one narthex, two corridor-sepulchers, a refectory, a scriptorium, the Chapel of Hamazasp, a belfry, several chapel-tombs and cross-stones (khachkars), all surrounded by a towered rampart. The Sanahin monastery contains St Astvatsatsin (Holy Mother of God), St Amenaprkich (Redeemer) and St Grigor Churches,  More than 50 khachkars (cross-stones) are preserved in Sanahin, amongst which the most valuable are the khachkars of Grigor Tuteordi and Sargis.  
+St Nshan Church is the oldest monument in the complex and was built between AD 976 and 991 (architect Trdat). 
+The bas-reliefs of the kings Smbat and Gourgen, standing in front of each other and holding a model of the church .                                            
+Numerous monuments of memorial and monumental art are preserved in the monastery. The Amenaprkich (Redeemer) khachkar (cross-stone) is located at the northern entrance of St Nshan Church.
+ St Karapet Church stands on the eastern part of the complex, while the chapel of Sargis   stands on the western side of Sanahin. 
+Its location in an active seismic and industrial zone, the pollution of the surrounding environment, as well as being on an active tourism route, are the main threats to the integrity of the site. 
+  To meet threats such as seismic activity, industrial pollution, development outside the property, the pressures of tourism, and decay, over time scientific-research, renovation, fortification, design and preventive measures have been undertaken in order to maintain the authenticity. In 2012, the rehabilitation process of Sanahin monastery was launched and preparatory measures initiated in order to meet the necessary requirements.</p>
+                         <p><img src="https://whc.unesco.org/uploads/thumbs/site_0777_0026-750-750-20241024163035.webp" style="width:100%; height:auto; border-radius: 4px; margin-top: 15px;"></p>`,
+                    hy: `<p>Հաղպատի և Սանահինի երկու վանական համալիրները համակցված հուշարձաններ են, որոնք գտնվում են Հայաստանի Լոռու մարզում: 10-13-րդ դարերով թվագրվող յուրաքանչյուր նոր շենքի կառուցման ժամանակ հաշվի են առնվել ֆունկցիոնալ դերը, գտնվելու վայրը և ոճական առանձնահատկությունները: Հաղպատի վանքը, որը հիմնադրվել է Խոսրովանուշ թագուհու կողմից 976 թվականին, բաղկացած է մեկ գավիթից, երկու միջանցք-դամբարաններից, սեղանատնից, գրատնից, Համազասպի մատուռից, զանգակատնից, մի քանի մատուռ-գերեզմաններից և խաչքարերից, որոնք բոլորը շրջապատված են աշտարակավոր պարսպապատով: Սանահինի վանքում կան Սուրբ Աստվածածին, Սուրբ Ամենափրկիչ և Սուրբ Գրիգոր եկեղեցիները։ Սանահինում պահպանվել են ավելի քան 50 խաչքարեր, որոնցից ամենաարժեքավորներն են Գրիգոր Տուտեորդու և Սարգսի խաչքարերը: Սուրբ Նշան եկեղեցին համալիրի ամենահին հուշարձանն է և կառուցվել է 976-991 թվականների միջև (ճարտարապետ՝ Տրդատ):
+Սմբատ և Գուրգեն թագավորների բարձրաքանդակները, որոնք կանգնած են միմյանց դիմաց և ձեռքներին պահում են եկեղեցու մանրակերտը:
+Վանքում պահպանվել են բազմաթիվ հուշարձաններ ։ Ամենափրկիչ խաչքարը գտնվում է Սուրբ Նշան եկեղեցու հյուսիսային մուտքի մոտ:
+Սուրբ Կարապետ եկեղեցին գտնվում է համալիրի արևելյան մասում, իսկ Սարգիս մատուռը՝ Սանահինի արևմտյան կողմում:
+Այն գտնվում է ակտիվ սեյսմիկ և արդյունաբերական գոտում, շրջակա միջավայրի աղտոտվածությունը, ինչպես նաև ակտիվ զբոսաշրջային երթուղու վրա գտնվելը տարածքի ամբողջականությանը սպառնացող հիմնական սպառնալիքներն են:
+Սեյսմիկ ակտիվությունը, արդյունաբերական աղտոտվածությունը, տարածքից դուրս զարգացումը, զբոսաշրջության ճնշումը և քայքայումը դիմակայելու համար ժամանակի ընթացքում ձեռնարկվել են գիտական հետազոտություններ, վերանորոգումներ, ամրացումներ, նախագծային և կանխարգելիչ միջոցառումներ՝ գոյությունը պահպանելու համար: 2012 թվականին մեկնարկել է Սանահինի վանքի վերականգնման գործընթացը և նախապատրաստական միջոցառումներ ձեռնարկվել՝ անհրաժեշտ պահանջները բավարարելու համար։.</p>
+                         <p><img src="https://whc.unesco.org/uploads/thumbs/site_0777_0026-750-750-20241024163035.webp" style="width:100%; height:auto; border-radius: 4px; margin-top: 15px;"></p>`
+                }
+            },
+            'duduk': {
+                titleKey: 'dudukTitle',
+                contentKey: 'duduk',
+                content: {
+                    en: `<p>The duduk, the Armenian oboe, is a double-reed wind instrument with a warm, soft, and slightly nasal timbre. It belongs to the family of aerophones, alongside the balaban in Azerbaijan and Iran, the duduki in Georgia, and the ney in Turkey. The body of the instrument is made from the soft wood of the apricot tree, while the reed, called ghamish or yegheg, is crafted from a local plant growing along the Arax River.
+                        The roots of Armenian duduk music date back to the era of King Tigran the Great (95–55 BC). It traditionally accompanies Armenian folk songs and dances and is performed at weddings, funerals, and other important events. Although there are renowned soloists such as Gevorg Dabaghyan and Vache Sharafyan, the duduk is usually played by two musicians: one holds a continuous drone using circular breathing, while the other performs the melody and improvisations.
+                        There are four main types of duduk, ranging in length from 28 to 40 cm, allowing for different moods and expressions. The 40-cm duduk is considered ideal for love songs, while the shorter versions often accompany dances. Modern craftsmen continue to experiment with various forms of the instrument. For many Armenians, the duduk symbolizes warmth, joy, and the essence of their history.
+                        In recent decades, however, the popularity of Armenian duduk music has declined, especially in the rural regions where it originated. The instrument is now heard less often at traditional festivities and more frequently in staged professional performances, which poses a risk to its authenticity and traditional vitality.</p>
+                        <p><img src="https://phoenixtour.org/wp-content/uploads/2021/05/00-ARMENIAN-DUDUK-cover-photo.jpg" style="width:100%; height:auto; border-radius: 4px; margin-top: 15px;"></p>`,
+                    hy: `<p>Դուդուկը, հայկական հոբոյը, երկլեզվակյա փողային գործիք է, որն ունի տաք, մեղմ և թեթևակի քթային տեմբր։ Այն պատկանում է աերոֆոնների ընտանիքին, Իրանում և Ադրբեջանում բալաբանին, Վրաստանում դուդուկիին և Թուրքիայում նեյին: Գործիքի մարմինը պատրաստված է ծիրանենու փափուկ փայտից, իսկ եղեգը, որը կոչվում է ղամիշ կամ եղեգ, պատրաստված է Արաքս գետի երկայնքով աճող տեղական բույսից:
+                        Հայկական դուդուկի երաժշտության արմատները հասնում են մինչև Տիգրան Մեծի (մ.թ.ա. 95–55 թթ.) դարաշրջան: Ավանդաբար այն ուղեկցում է հայկական ժողովրդական երգերն ու պարերը և կատարվում է հարսանիքների, հուղարկավորությունների և այլ կարևոր իրադարձությունների ժամանակ։ Չնայած կան հայտնի մենակատարներ, ինչպիսիք են Գևորգ Դաբաղյանը և Վաչե Շարաֆյանը, դուդուկը սովորաբար նվագում են երկու երաժիշտներ. մեկը շրջանաձև շնչառությամբ պահում է անընդհատ դրոն, իսկ մյուսը կատարում է մեղեդին և իմպրովիզացիաները:
+                        Կան դուդուկի չորս հիմնական տեսակներ, որոնց երկարությունը տատանվում է 28-ից 40 սմ-ի սահմաններում՝ թույլ տալով տարբեր տրամադրություններ ու արտահայտություններ։ 40 սմ դուդուկը համարվում է իդեալական սիրային երգերի համար, իսկ ավելի կարճ տարբերակները հաճախ ուղեկցում են պարերին։ Ժամանակակից արհեստավորները շարունակում են փորձարկումներ կատարել գործիքի տարբեր ձևերի վրա: Շատ հայերի համար դուդուկը խորհրդանշում է ջերմություն, ուրախություն և իրենց պատմության էությունը։
+                        Սակայն վերջին տասնամյակներում հայկական դուդուկի երաժշտության հանրաճանաչությունը նվազել է, հատկապես գյուղական շրջաններում, որտեղ այն ծագել է։ Գործիքն այժմ ավելի քիչ է հնչում ավանդական տոնակատարություններին և ավելի հաճախ՝ բեմադրված մասնագիտական կատարումներում, ինչը վտանգ է ներկայացնում նրա իսկության և ավանդական կենսունակության համար։</p>
+                        <p><img src="https://phoenixtour.org/wp-content/uploads/2021/05/00-ARMENIAN-DUDUK-cover-photo.jpg" style="width:100%; height:auto; border-radius: 4px; margin-top: 15px;"></p>`
+                }
+            },
+            'Lavash': {
+                titleKey: 'lavashTitle',
+                contentKey: 'Lavash',
+                content: {
+                    en: `<p>Lavash is a traditional thin Armenian bread that is an important part of the national cuisine.
+                        It is made from flour and water, rolled into very thin sheets, placed on a special cushion, and then baked on the wall of a clay oven for less than a minute.
+                        Lavash is usually enjoyed with cheese, herbs, or meat, and can stay fresh for up to six months.It also has a special role in Armenian weddings, where it is placed on the shoulders of the bride and groom to bring them good luck and a happy family life.Making lavash brings families and communities together. Young girls start as helpers and learn the skills over time. Men help by making the cushions and building the ovens.</p>
+                        <p><img src="https://armenia-hayastan.com/wp-content/uploads/2023/06/armenian-lavash.jpg" style="width:100%; height:auto; border-radius: 4px; margin-top: 15px;"></p>`,
+                    hy: `<p>Լավաշը ավանդական բարակ հայկական հաց է, որը ազգային խոհանոցի կարևոր մասն է կազմում:
+                        Այն պատրաստվում է ալյուրից և ջրից, գլորվում շատ բարակ շերտերի, դրվում է հատուկ բարձիկի վրա, ապա թխվում է կավե թոնրի պատին մեկ րոպեից պակաս ժամանակում:
+                        Լավաշը սովորաբար ուտում են պանրի, կանաչու կամ մսի հետ, և այն կարող է մնալ թարմ մինչև վեց ամիս։ Այն նաև հատուկ դեր ունի հայկական հարսանիքներում, որտեղ այն դրվում է հարսի և փեսայի ուսերին՝ նրանց բարեբախտություն և երջանիկ ընտանեկան կյանք բերելու համար: Լավաշ պատրաստելը մերձեցնում է ընտանիքներին և համայնքներին։ Երիտասարդ աղջիկները սկսում են որպես օգնականներ և ժամանակի ընթացքում սովորում են հմտությունները: Տղամարդիկ օգնում են բարձիկներ պատրաստելով և թոնիրներ կառուցելով:</p>
+                        <p><img src="https://armenia-hayastan.com/wp-content/uploads/2023/06/armenian-lavash.jpg" style="width:100%; height:auto; border-radius: 4px; margin-top: 15px;"></p>`
+                }
+            },
+            'geghard': {
+                titleKey: 'geghardTitle',
+                contentKey: 'geghard',
+                content: {
+                    en: `<p> The Monastery of Geghard and the Upper Azat Valley is a designated UNESCO World Heritage Site. It was officially inscribed on the UNESCO list in the year 2000. The monastery of Geghard and the Upper Azat Valley contains a number of churches and tombs, most of them cut into the living rock, which illustrate Armenian medieval architecture at its highest point. The complex of medieval buildings is set into a landscape of great natural beauty, at the entrance to the Azat Valley. High cliffs from the northern side surround the complex while the defensive wall encircles the rest.
+
+                        The monuments included in the property are dated from the 4th to the 13th century. At the early period, the Monastery was called Ayrivank (Monastery in the Cave) because of its rock-cut construction. The monastery was founded, according to tradition by St. Gregory the Illuminator, and was built following the adoption of Christianity as a state religion in Armenia (beginning of the 4th century AD). The main architectural complex was completed in the 13th century AD and consists of the cathedral, the adjacent narthex, eastern and western rock-cut churches, the family tomb of Proshyan princes, Papak’s and Ruzukan’s tomb-chapel, as well as various cells and numerous rock-cut cross-stones (khachkars).</p>
+                        <p><img src="https://whc.unesco.org/uploads/thumbs/site_0960_0035-1200-630-20241024163338.jpg" style="width:100%; height:auto; border-radius: 4px; margin-top: 15px;"></p>`,
+                    hy: `<p>Գեղարդի վանքը և Ազատի վերին հովիտը ՅՈՒՆԵՍԿՕ-ի Համաշխարհային ժառանգության վայր է: Այն պաշտոնապես ներառվել է ՅՈՒՆԵՍԿՕ-ի ցուցակում 2000 թվականին: Գեղարդի վանքը և Ազատի վերին հովիտը պարունակում են մի շարք եկեղեցիներ և դամբարաններ, որոնց մեծ մասը կերտված է կենդանի ժայռի մեջ, որոնք ցույց են տալիս հայկական միջնադարյան ճարտարապետությունը իր ամենաբարձր կետում: Միջնադարյան շենքերի համալիրը տեղակայված է մեծ բնական գեղեցկության լանդշաֆտում, Ազատի հովտի մուտքի մոտ: Հյուսիսային կողմից բարձր ժայռերը շրջապատում են համալիրը, իսկ մնացած մասը շրջապատված է պաշտպանական պատով:
+
+                        Հուշարձանները թվագրվում են 4-րդ դարից մինչև 13-րդ դարը: Վաղ շրջանում վանքը կոչվում էր Այրիվանք (Քարանձավային վանք)՝ ժայռափոր կառուցվածքի պատճառով։ Ավանդույթի համաձայն՝ վանքը հիմնադրել է Սուրբ Գրիգոր Լուսավորիչը և կառուցվել է Հայաստանում Քրիստոնեության որպես պետական կրոն ընդունումից հետո (4-րդ դարի սկիզբ): Հիմնական ճարտարապետական համալիրը ավարտվել է 13-րդ դարում և բաղկացած է մայր տաճարից, հարակից գավիթից, արևելյան և արևմտյան ժայռափոր եկեղեցիներից, Պրոշյան իշխանների ընտանեկան դամբարանից, Պապաքի և Ռուզուկանի դամբարան-մատուռից, ինչպես նաև տարբեր խցերից և բազմաթիվ ժայռափոր խաչքարերից:</p>
+                        <p><img src="https://whc.unesco.org/uploads/thumbs/site_0960_0035-1200-630-20241024163338.jpg" style="width:100%; height:auto; border-radius: 4px; margin-top: 15px;"></p>`
+                }
+            },
+            'zvartnoc': {
+                titleKey: 'zvartnotsTitle',
+                contentKey: 'zvartnoc',
+                content: {
+                    en: `<p>Zvartnots Cathedral is a 7th-century Armenian church built between 643 and 652 AD during the rule of Catholicos Nerses III, known as Nerses the Builder. The name “Zvartnots” is usually interpreted as “celestial angels.” The cathedral was dedicated to Saint Gregory the Illuminator and stood near the old city of Vagharshapat, close to today’s Etchmiadzin.
+
+                        Architecturally, Zvartnots was one of the most innovative churches of its era. It used a unique circular or polygonal exterior plan with a centrally planned interior based on a cross-shaped tetraconch design. Scholars believe the structure rose in three tiers, reaching an estimated height of around 45 meters. Its ambitious engineering and form represented a major development in early medieval Armenian architecture and influenced later church designs both inside Armenia and beyond.
+
+                        Zvartnots collapsed in the 10th century. Most historians attribute the destruction to a strong earthquake, although some sources also mention the decline of the region and possible invasions. After its collapse, the cathedral remained buried for centuries. It was rediscovered through archaeological excavations conducted from 1900 to 1907, which revealed the foundations, fragments of columns, capitals, decorative carvings, and parts of the adjacent palace complex.
+
+                        Although the building is now in ruins, the archaeological remains provide clear evidence of its scale, layout, and detailed stonework. Based on these remains, the architect Toros Toramanian and later researchers created reconstructions that show how impressive and monumental the cathedral must have been.
+
+                        In 2000, Zvartnots was inscribed on the UNESCO World Heritage List as part of the site titled “Cathedral and Churches of Echmiadzin and the Archaeological Site of Zvartnots.” UNESCO recognizes the cathedral as a masterpiece of Armenian medieval architecture and an important example of the development of early Christian architecture in the region.
+
+                        Today, visitors can see the ruins of the circular foundation, column bases, fragments of carved decorations, and a museum area displaying artifacts and a model of the cathedral. Despite being in ruins, Zvartnots remains one of the most significant and symbolically important monuments of Armenian heritage.</p>
+                        <p><img src="https://happyholidays.am/wp-content/uploads/2025/07/zvarnots-armenia.jpg" style="width:100%; height:auto; border-radius: 4px; margin-top: 15px;"></p>`,
+                    hy: `<p>Զվարթնոցի մայր տաճարը 7-րդ դարի հայկական եկեղեցի է, որը կառուցվել է 643-652 թվականներին Կաթողիկոս Ներսես III-ի, հայտնի որպես Ներսես Շինարարի, օրոք: «Զվարթնոց» անունը սովորաբար մեկնաբանվում է որպես «երկնային հրեշտակներ»: Տաճարը նվիրված էր Սուրբ Գրիգոր Լուսավորչին և գտնվում էր Վաղարշապատի հին քաղաքի մոտ, այսօրվա Էջմիածնի մոտակայքում:
+
+                        Ճարտարապետական առումով Զվարթնոցը իր դարաշրջանի ամենանորարար եկեղեցիներից էր։ Այն օգտագործում էր յուրօրինակ շրջանաձև կամ բազմանկյուն արտաքին հատակագիծ՝ կենտրոնացված խաչաձև տետրակոնքի դիզայնով ներքին հատակագծով։ Գիտնականները կարծում են, որ կառույցը բարձրացել է երեք աստիճանով՝ հասնելով մոտ 45 մետր բարձրության։ Նրա հավակնոտ ինժեներիան և ձևը ներկայացնում էին վաղ միջնադարյան հայկական ճարտարապետության մեջ մեծ զարգացում և ազդեցություն ունեցան հետագա եկեղեցական նախագծերի վրա ինչպես Հայաստանում, այնպես էլ նրա սահմաններից դուրս:
+
+                        Զվարթնոցը փլուզվել է 10-րդ դարում: Պատմաբանների մեծ մասը ավերումը վերագրում է ուժեղ երկրաշարժին, չնայած որոշ աղբյուրներ նշում են նաև տարածաշրջանի անկումը և հնարավոր ներխուժումները: Իր փլուզումից հետո տաճարը մնացել է թաղված դարեր շարունակ: Այն վերագտնվել է 1900-1907 թվականներին անցկացված հնագիտական պեղումների արդյունքում, որոնք բացահայտել են հիմքերը, սյուների բեկորները, խոյակները, դեկորատիվ փորագրությունները և հարակից պալատական համալիրի մասերը:
+
+                        Թեև շենքն այժմ ավերակ է, հնագիտական մնացորդները հստակ ապացույցներ են տալիս նրա մասշտաբի, դասավորության և մանրամասն քարագործության մասին: Այս մնացորդների հիմնա վրա ճարտարապետ Թորոս Թորամանյանը և հետագա հետազոտողները ստեղծել են վերակառուցումներ, որոնք ցույց են տալիս, թե որքան տպավորիչ և հուշարձանային պետք է եղած լինի տաճարը:
+
+                        2000 թվականին Զվարթնոցը ներառվել է ՅՈՒՆԵՍԿՕ-ի Համաշխարհային ժառանգության ցանկում՝ «Էջմիածնի Մայր տաճարը և եկեղեցիները և Զվարթնոցի հնագիտական վայրը» վերնագրով վայրի կազմում: ՅՈՒՆԵՍԿՕ-ն ճանաչում է տաճարը որպես հայկական միջնադարյան ճարտարապետության գլուխգործոց և վաղ քրիստոնեական ճարտարապետության զարգացման կարևոր օրինակ տարածաշրջանում:
+
+                        Այսօր այցելուները կարող են տեսնել շրջանաձև հիմքի ավերակները, սյուների հիմքերը, փորագրված զարդանախշերի բեկորները և թանգարանային տարածքը, որտեղ ցուցադրվում են արտեֆակտներ և տաճարի մոդելը: Չնայած ավերակներում գտնվելուն, Զվարթնոցը մնում է հայկական ժառանգության ամենակարևոր և խորհրդանշական նշանակություն ունեցող հուշարձաններից մեկը:</p>
+                        <p><img src="https://happyholidays.am/wp-content/uploads/2025/07/zvarnots-armenia.jpg" style="width:100%; height:auto; border-radius: 4px; margin-top: 15px;"></p>`
+                }
+            }
+        };
+
+        const detailsContainer = document.getElementById('details-container');
+        const detailsContent = document.getElementById('details-content');
+
+        function showDetails(id) {
+            const data = siteDetails[id];
+            const currentLang = htmlElement.getAttribute('lang') || 'en';
+            const translatedTitle = translations[currentLang][data.titleKey];
+            const translatedContent = data.content[currentLang];
+            
+            detailsContent.innerHTML = `<h3>${translatedTitle}</h3>${translatedContent}`;
+            detailsContainer.classList.remove('hidden');
+            detailsContainer.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+
+        function hideDetails() {
+            detailsContainer.classList.add('hidden');
+        }
+    </script>
+</body>
+</html>
